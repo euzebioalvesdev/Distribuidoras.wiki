@@ -17,14 +17,21 @@ Bem-vindo à documentação oficial do sistema. Aqui você encontrará informaç
 
 ---
 
-## Sobre o Projeto
+## Resumo do Projeto
 
-Este sistema foi desenvolvido para atender às necessidades de controle interno de distribuidoras de bebidas, com foco em:
-
-- Agilidade nas operações de venda e estoque
-- Segurança e rastreabilidade dos dados financeiros
-- Facilidade na geração de documentos fiscais e relatórios gerenciais
-- Escalabilidade para integrações futuras e personalizações
+| Item                   | Detalhes                                                                 |
+|------------------------|--------------------------------------------------------------------------|
+| **Nome**               | Sistema de Gestão para Distribuidora de Bebidas                         |
+| **Descrição**          | Plataforma web para controle de estoque, vendas, financeiro e NF-e      |
+| **Público-alvo**       | Distribuidoras de bebidas (pequeno a grande porte)                      |
+| **Principais Módulos** | Estoque, Vendas, Contas a Pagar/Receber, Relatórios, NF-e/NFC-e         |
+| **Tecnologias**        | Python, FastAPI, SQLite, SQLAlchemy, Jinja2, ReportLab, JWT             |
+| **Status**             | Em desenvolvimento                                                      |
+| **Versão Atual**       | 0.1.0 (MVP funcional)                                                   |
+| **Deploy**             | Local (futuramente online)                                              |
+| **Autenticação**       | JWT com perfis: admin, financeiro, operador                             |
+| **Documentação da API**| `/docs` (Swagger) e `/redoc` (Redoc)                                    |
+| **Responsável Técnico**| Euzebio Alves                                                           |
 
 ---
 
