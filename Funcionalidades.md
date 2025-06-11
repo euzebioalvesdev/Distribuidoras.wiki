@@ -1,70 +1,70 @@
-`⚙️ Funcionalidades do Sistema
-Abaixo estão descritas as principais funcionalidades já implementadas ou previstas para o Sistema de Gestão para Distribuidora de Bebidas:
+# Funcionalidades do Sistema
 
-📦 1. Controle de Estoque
-Cadastro de produtos (bebidas, embalagens, brindes, etc.)
+Esta página apresenta as principais funcionalidades já implementadas ou previstas para o Sistema de Gestão para Distribuidora de Bebidas.
 
-Entrada e saída de produtos com histórico
+---
 
-Alerta de produtos com estoque mínimo
+## 1. Controle de Estoque
 
-Relatórios de movimentações e inventário
+- Cadastro de produtos (bebidas, embalagens, brindes etc.)
+- Entrada e saída de produtos com histórico
+- Alerta de produtos com estoque mínimo
+- Relatórios de movimentações e inventário
 
-💰 2. Fluxo de Caixa
-Registro de entradas (vendas, recebimentos)
+---
 
-Registro de saídas (compras, despesas)
+## 2. Fluxo de Caixa
 
-Saldo diário, semanal e mensal
+- Registro de entradas (vendas, recebimentos)
+- Registro de saídas (compras, despesas)
+- Saldo diário, semanal e mensal
+- Geração de relatórios financeiros
 
-Geração de relatórios financeiros
+---
 
-📑 3. Contas a Pagar e a Receber
-Cadastro de contas fixas e variáveis
+## 3. Contas a Pagar e a Receber
 
-Acompanhamento de vencimentos e pagamentos
+- Cadastro de contas fixas e variáveis
+- Acompanhamento de vencimentos e pagamentos
+- Controle de inadimplência
+- Relatórios por período e status
 
-Controle de inadimplência e geração de boletos (futuramente)
+---
 
-Relatórios por período e status
+## 4. Gestão de Clientes e Fornecedores
 
-👥 4. Gestão de Clientes e Fornecedores
-Cadastro de clientes (com histórico de compras)
+- Cadastro completo de clientes
+- Cadastro de fornecedores com histórico de entregas
+- Filtros por tipo, região e volume de compra
 
-Cadastro de fornecedores (com histórico de compras e entregas)
+---
 
-Segmentação por tipo, região ou volume
+## 5. Emissão de Nota Fiscal Eletrônica (NF-e / NFC-e)
 
-📄 5. Emissão de Nota Fiscal Eletrônica (NF-e / NFC-e)
-Integração com SEFAZ para emissão em tempo real
+- Integração com SEFAZ para emissão em tempo real
+- Geração de DANFE (PDF)
+- Registro automático no estoque e contas a receber
+- Histórico completo por cliente
 
-Geração de DANFE (PDF)
+---
 
-Registro automático no estoque e contas a receber
+## 6. Controle de Usuários e Perfis de Acesso
 
-Histórico completo por cliente
+- Login com autenticação segura
+- Perfis de acesso: administrador, operador, financeiro, etc.
+- Controle de permissões por módulo
 
-🔐 6. Controle de Usuários e Perfis de Acesso
-Autenticação com login e senha
+---
 
-Perfis de acesso (ex: admin, operador, financeiro)
+## 7. Relatórios e Análises
 
-Permissões configuráveis por módulo
+- Relatórios financeiros (vendas, lucros, fluxo de caixa)
+- Relatórios de movimentação de estoque
+- Relatórios personalizados por período ou cliente
 
-🧾 7. Relatórios e Análises
-Relatórios financeiros (fluxo de caixa, lucro, vendas)
+---
 
-Relatórios de estoque e movimentações
+## 8. Planejamento de Entregas (em desenvolvimento)
 
-Relatórios por cliente, por produto ou por período
-
-📆 8. Planejamento de Entregas (previsto)
-Agenda de entregas
-
-Otimização por região
-
-Geração de rotas e status de entrega
-
-📌 Essa lista será expandida conforme novas entregas forem implementadas.
-
-`
+- Agenda de entregas por dia e região
+- Geração de rotas e status de entrega
