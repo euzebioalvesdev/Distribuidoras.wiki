@@ -1,7 +1,4 @@
-📘 Página: Funcionalidades
-Aqui está o conteúdo para colar na Wiki na página Funcionalidades:
-
-⚙️ Funcionalidades do Sistema
+`⚙️ Funcionalidades do Sistema
 Abaixo estão descritas as principais funcionalidades já implementadas ou previstas para o Sistema de Gestão para Distribuidora de Bebidas:
 
 📦 1. Controle de Estoque
@@ -70,3 +67,4 @@ Geração de rotas e status de entrega
 
 📌 Essa lista será expandida conforme novas entregas forem implementadas.
 
+`
