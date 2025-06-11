@@ -1,29 +1,3 @@
-Abaixo estão descritos os principais endpoints disponíveis na API do sistema. Todos os endpoints protegidos requerem autenticação via token JWT.
-
----
-
-## 🔐 Autenticação
-
-### `POST /auth/login`
-
-Autentica o usuário e retorna o token JWT.
-
-**Body (JSON):**
-```json
-{
-  "email": "usuario@exemplo.com",
-  "senha": "123456"
-}
-
-**Response (JSON)**
-```json
-{
-  "access_token": "jwt.token.aqui",
-  "token_type": "bearer"
-}
-
----
-
 👥 Usuários
 POST /usuarios/
 Cria um novo usuário (apenas admin pode acessar).
