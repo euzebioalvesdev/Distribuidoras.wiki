@@ -1,89 +1,107 @@
-👥 Usuários
-POST /usuarios/
-Cria um novo usuário (apenas admin pode acessar).
+# Endpoints da API
 
-GET /usuarios/
-Lista todos os usuários cadastrados.
+Esta página lista os principais endpoints REST disponíveis no sistema da distribuidora de bebidas. A maioria das rotas requer autenticação via token JWT.
 
-GET /usuarios/{id}
-Consulta um usuário pelo ID.
+---
 
-PUT /usuarios/{id}
-Atualiza dados de um usuário.
+## Autenticação
 
-DELETE /usuarios/{id}
-Remove um usuário.
+### POST /auth/login
 
-🧾 Clientes
-POST /clientes/
-Cadastra um novo cliente.
+Autentica o usuário e retorna um token JWT.
 
-GET /clientes/
-Lista todos os clientes.
+**Body (JSON):**
 
-GET /clientes/{id}
-Consulta um cliente pelo ID.
+{
+"email": "usuario@exemplo.com",
+"senha": "123456"
+}
 
-PUT /clientes/{id}
-Atualiza dados do cliente.
+javascript
+Copiar
+Editar
 
-DELETE /clientes/{id}
-Exclui o cliente.
+**Resposta (JSON):**
 
-📦 Produtos
-POST /produtos/
-Cadastra um novo produto.
+{
+"access_token": "jwt.token.aqui",
+"token_type": "bearer"
+}
 
-GET /produtos/
-Lista todos os produtos.
+yaml
+Copiar
+Editar
 
-GET /produtos/{id}
-Consulta um produto pelo ID.
+---
 
-PUT /produtos/{id}
-Atualiza um produto.
+## Usuários
 
-DELETE /produtos/{id}
-Remove um produto.
+- **POST /usuarios/** – Cria um novo usuário (acesso restrito ao perfil admin)
+- **GET /usuarios/** – Lista todos os usuários
+- **GET /usuarios/{id}** – Consulta um usuário por ID
+- **PUT /usuarios/{id}** – Atualiza dados de um usuário
+- **DELETE /usuarios/{id}** – Remove um usuário
 
-🛒 Vendas
-POST /vendas/
-Registra uma nova venda.
+---
 
-GET /vendas/
-Lista todas as vendas registradas.
+## Clientes
 
-GET /vendas/{id}
-Consulta uma venda pelo ID.
+- **POST /clientes/** – Cadastra um novo cliente
+- **GET /clientes/** – Lista todos os clientes
+- **GET /clientes/{id}** – Consulta um cliente por ID
+- **PUT /clientes/{id}** – Atualiza os dados do cliente
+- **DELETE /clientes/{id}** – Exclui um cliente
 
-💸 Contas a Pagar e a Receber
-GET /contas/receber
-Lista contas a receber.
+---
 
-GET /contas/pagar
-Lista contas a pagar.
+## Produtos
 
-POST /contas/
-Cria uma conta a pagar ou receber.
+- **POST /produtos/** – Cadastra um novo produto
+- **GET /produtos/** – Lista todos os produtos
+- **GET /produtos/{id}** – Consulta um produto por ID
+- **PUT /produtos/{id}** – Atualiza um produto
+- **DELETE /produtos/{id}** – Remove um produto
 
-PUT /contas/{id}
-Atualiza o status de uma conta (ex: marcar como paga).
+---
 
-📊 Relatórios (previstos)
-Os endpoints de relatórios ainda estão em desenvolvimento, mas incluirão:
+## Vendas
 
-GET /relatorios/vendas
+- **POST /vendas/** – Registra uma nova venda
+- **GET /vendas/** – Lista todas as vendas
+- **GET /vendas/{id}** – Consulta uma venda por ID
 
-GET /relatorios/estoque
+---
 
-GET /relatorios/caixa
+## Contas a Pagar e a Receber
 
-⚙️ Observações
-Todos os endpoints seguem o padrão REST.
+- **GET /contas/receber** – Lista contas a receber
+- **GET /contas/pagar** – Lista contas a pagar
+- **POST /contas/** – Cria uma nova conta a pagar ou receber
+- **PUT /contas/{id}** – Atualiza status da conta (ex: marcar como paga)
 
-As respostas são no formato JSON.
+---
 
-Autenticação JWT deve ser enviada no header:
-Authorization: Bearer <seu_token>
+## Relatórios (em desenvolvimento)
 
-Esta documentação será atualizada conforme novos endpoints forem publicados na API.
+Os seguintes endpoints estão previstos:
+
+- **GET /relatorios/vendas** – Vendas por período e cliente
+- **GET /relatorios/estoque** – Estoque atual e movimentações
+- **GET /relatorios/caixa** – Fluxo de caixa por período
+
+---
+
+## Observações
+
+- Todas as rotas retornam dados no formato **JSON**
+- Para endpoints protegidos, enviar o cabeçalho:
+
+Authorization: Bearer <seu_token_jwt>
+
+yaml
+Copiar
+Editar
+
+---
+
+Esta documentação será atualizada conforme novos endpoints forem implementados.
