@@ -20,10 +20,6 @@ Abra o terminal e execute:
 git clone https://github.com/euzebioalvesdev/Distribuidoras.git
 cd Distribuidoras
 
-yaml
-Copiar
-Editar
-
 ---
 
 ## Criando o ambiente virtual
@@ -33,18 +29,10 @@ Editar
 python3 -m venv venv
 source venv/bin/activate
 
-shell
-Copiar
-Editar
-
 ### Windows
 
 python -m venv venv
 venv\Scripts\activate
-
-yaml
-Copiar
-Editar
 
 ---
 
@@ -54,10 +42,6 @@ Com o ambiente virtual ativado:
 
 pip install -r requirements.txt
 
-yaml
-Copiar
-Editar
-
 ---
 
 ## Executando o servidor
@@ -66,17 +50,9 @@ Execute o comando abaixo para iniciar o servidor em modo de desenvolvimento:
 
 uvicorn main:app --reload
 
-css
-Copiar
-Editar
-
 A aplicação estará disponível em:
 
 http://127.0.0.1:8000
-
-yaml
-Copiar
-Editar
 
 ---
 
@@ -94,10 +70,6 @@ O sistema pode utilizar um arquivo `.env` na raiz do projeto com informações c
 DATABASE_URL=sqlite:///./app.db
 SECRET_KEY=chave-secreta
 
-yaml
-Copiar
-Editar
-
 ---
 
 ## Estrutura de pastas (sugestao)
@@ -113,10 +85,6 @@ Editar
 ├── requirements.txt
 ├── README.md
 └── .gitignore
-
-yaml
-Copiar
-Editar
 
 ---
 
