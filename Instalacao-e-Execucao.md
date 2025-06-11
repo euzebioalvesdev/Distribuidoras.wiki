@@ -72,19 +72,19 @@ SECRET_KEY=chave-secreta
 
 ---
 
-## Estrutura de pastas (sugestao)
+```## Estrutura de pastas (sugestao)```
 
-.
-├── app/
-│ ├── models/
-│ ├── routes/
-│ ├── services/
-│ ├── core/
-│ └── main.py
-├── .env
-├── requirements.txt
-├── README.md
-└── .gitignore
+```.```
+```├── app/```
+```│ ├── models/```
+```│ ├── routes/```
+```│ ├── services/```
+```│ ├── core/```
+```│ └── main.py```
+```├── .env```
+```├── requirements.txt```
+```├── README.md```
+```└── .gitignore```
 
 ---
 
