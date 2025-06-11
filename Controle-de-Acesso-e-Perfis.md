@@ -10,41 +10,26 @@ O sistema utiliza autenticação via **token JWT (JSON Web Token)**.
 
 ### Endpoint de login:
 
-POST /auth/login
-
-shell
-Copiar
-Editar
+```POST /auth/login```
 
 ### Body (exemplo):
 
-{
+```{
 "email": "usuario@exemplo.com",
 "senha": "123456"
-}
+}```
 
-nginx
-Copiar
-Editar
 
 Ao autenticar com sucesso, o sistema retorna um token JWT no formato:
 
-{
+```{
 "access_token": "jwt.token.aqui",
 "token_type": "bearer"
-}
-
-yaml
-Copiar
-Editar
+}```
 
 Este token deve ser enviado no cabeçalho de todas as requisições protegidas:
 
-Authorization: Bearer <access_token>
-
-yaml
-Copiar
-Editar
+```Authorization: Bearer <access_token>```
 
 ---
 
@@ -80,11 +65,7 @@ O sistema define diferentes **perfis de acesso**, cada um com permissões espec�
 - Cada endpoint da API verifica se o token JWT contém o perfil necessário
 - Em caso de acesso não autorizado, a API retorna:
 
-403 Forbidden - Acesso não permitido para este perfil
-
-yaml
-Copiar
-Editar
+```403 Forbidden - Acesso não permitido para este perfil```
 
 ---
 
