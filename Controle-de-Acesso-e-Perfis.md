@@ -1,4 +1,4 @@
-`# Controle de Acesso e Perfis
+# Controle de Acesso e Perfis
 
 Esta página descreve como funciona o sistema de autenticação, autorização e controle de permissões no sistema da distribuidora de bebidas.
 
@@ -97,4 +97,3 @@ Editar
 ---
 
 Esta página será atualizada conforme novos perfis ou regras forem implementadas.
-`
