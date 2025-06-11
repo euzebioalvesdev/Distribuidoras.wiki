@@ -21,10 +21,6 @@ Execute o seguinte comando no terminal:
 git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
 cd SEU-REPOSITORIO
 
-yaml
-Copiar
-Editar
-
 ---
 
 ## Criando e ativando um ambiente virtual
@@ -34,18 +30,10 @@ Editar
 python3 -m venv venv
 source venv/bin/activate
 
-markdown
-Copiar
-Editar
-
 **Windows (cmd):**
 
 python -m venv venv
 venv\Scripts\activate
-
-yaml
-Copiar
-Editar
 
 ---
 
@@ -55,10 +43,6 @@ Após ativar o ambiente virtual, execute:
 
 pip install -r requirements.txt
 
-yaml
-Copiar
-Editar
-
 ---
 
 ## Executando o servidor
@@ -66,10 +50,6 @@ Editar
 Para iniciar a aplicação em modo de desenvolvimento com reload automático:
 
 uvicorn main:app --reload
-
-yaml
-Copiar
-Editar
 
 > Substitua `main:app` pelo caminho correto do seu arquivo principal, se estiver em outra pasta ou com outro nome.
 
@@ -80,10 +60,6 @@ Editar
 Após iniciar o servidor, acesse no navegador:
 
 http://127.0.0.1:8000
-
-yaml
-Copiar
-Editar
 
 A documentação interativa da API estará disponível em:
 
@@ -98,10 +74,6 @@ O projeto pode utilizar um arquivo `.env` para configurar dados sensíveis. Exem
 
 DATABASE_URL=sqlite:///./app.db
 SECRET_KEY=sua-chave-secreta
-
-yaml
-Copiar
-Editar
 
 ---
 
@@ -118,10 +90,6 @@ Editar
 ├── requirements.txt
 ├── README.md
 └── .gitignore
-
-yaml
-Copiar
-Editar
 
 ---
 
