@@ -72,7 +72,7 @@ SECRET_KEY=chave-secreta
 
 ---
 
-```## Estrutura de pastas (sugestao)```
+## Estrutura de pastas (sugestao)
 
 ```.
 ├── app/
