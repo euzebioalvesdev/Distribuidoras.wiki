@@ -1,4 +1,4 @@
-📘 Página: Funcionalidades
+`📘 Página: Funcionalidades
 Aqui está o conteúdo para colar na Wiki na página Funcionalidades:
 
 ⚙️ Funcionalidades do Sistema
@@ -70,3 +70,4 @@ Geração de rotas e status de entrega
 
 📌 Essa lista será expandida conforme novas entregas forem implementadas.
 
+`
