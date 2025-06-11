@@ -14,7 +14,7 @@ O sistema utiliza autenticação via **token JWT (JSON Web Token)**.
 
 ### Body (exemplo):
 
-{
+```{
 "email": "usuario@exemplo.com",
 "senha": "123456"
 }
