@@ -14,10 +14,10 @@ O sistema utiliza autenticação via **token JWT (JSON Web Token)**.
 
 ### Body (exemplo):
 
-```{```
-```"email": "usuario@exemplo.com",```
-```"senha": "123456"```
-```}```
+```{
+"email": "usuario@exemplo.com",
+"senha": "123456"
+}```
 
 
 Ao autenticar com sucesso, o sistema retorna um token JWT no formato:
