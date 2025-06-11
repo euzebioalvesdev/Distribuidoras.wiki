@@ -14,18 +14,18 @@ O sistema utiliza autenticação via **token JWT (JSON Web Token)**.
 
 ### Body (exemplo):
 
-```{
+{
 "email": "usuario@exemplo.com",
 "senha": "123456"
-}```
+}
 
 
 Ao autenticar com sucesso, o sistema retorna um token JWT no formato:
 
-```{
+{
 "access_token": "jwt.token.aqui",
 "token_type": "bearer"
-}```
+}
 
 Este token deve ser enviado no cabeçalho de todas as requisições protegidas:
 
